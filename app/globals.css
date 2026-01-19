@@ -5,12 +5,13 @@
   --foreground: #171717;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --color-bg-dark:#1c1c1c;
+  --color-green: #4ADEA3;
+  --color-green-soft: #7CF2C2;
+  --color-gray-text: #B3B3B3;
 }
+
 
 @media (prefers-color-scheme: dark) {
   :root {
